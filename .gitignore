@@ -1,0 +1,55 @@
+# Python cache
+__pycache__/
+**/__pycache__/
+*.py[cod]
+
+# Virtual environments
+venv/
+.venv/
+env/
+**/.venv/
+
+# Environment variables and secrets
+.env
+.env.*
+**/.env
+**/.env.*
+!.env.example
+!**/.env.example
+
+# Streamlit secrets
+.streamlit/secrets.toml
+**/.streamlit/secrets.toml
+
+# IDE files
+.vscode/
+.idea/
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Temporary files
+*.log
+*.tmp
+*.bak
+CHAT_INPUT_FIX.txt
+
+# Build files
+build/
+dist/
+
+# Testing cache
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Chroma vector database
+**/chroma_db/
+
+# Local databases
+*.db
+*.sqlite3
+
+backend/documents/*.pdf

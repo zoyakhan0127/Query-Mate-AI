@@ -1,0 +1,56 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>QueryMate AI</title>
+<link rel="icon" href="assets/logo.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<section id="login" class="login">
+  <div class="login-card">
+    <div class="brand"><img src="assets/logo.svg" alt=""><span>QueryMate AI</span></div>
+    <h1>Welcome to QueryMate AI</h1>
+    <p class="sub">Your University Data, Made Simple</p>
+    <div class="tabs" id="roleTabs" role="tablist">
+      <span class="tab-ind"></span>
+      <button class="tab active" data-role="Admin">Admin</button>
+      <button class="tab" data-role="HOD">HOD</button>
+      <button class="tab" data-role="Staff">Staff</button>
+    </div>
+    <p class="role-desc" id="roleDesc"></p>
+    <form id="loginForm" autocomplete="off">
+      <label>User ID<input id="uid" type="text" placeholder="e.g. AD_admin"></label>
+      <label>Password
+        <span class="pw"><input id="pw" type="password" placeholder="Enter password"><button type="button" id="eye" aria-label="Show password"></button></span>
+      </label>
+      <div class="row-between"><label class="check"><input type="checkbox"> Remember me</label><a href="#" id="forgot">Forgot password?</a></div>
+      <button class="btn primary block" id="signin" type="submit"><span>Sign in</span></button>
+    </form>
+    <p class="secure">Use your role-specific User ID to sign in.</p>
+  </div>
+</section>
+
+<div id="app" class="app hidden">
+  <aside class="sidebar" id="sidebar">
+    <div class="brand"><img src="assets/logo.svg" alt=""><span>QueryMate AI</span></div>
+    <nav id="nav"></nav>
+    <button class="nav-item logout" id="logout"></button>
+  </aside>
+  <div class="scrim" id="scrim"></div>
+  <div class="main">
+    <header class="topbar">
+      <button class="icon-btn menu" id="menuBtn" aria-label="Menu"></button>
+      <div class="crumb" id="crumb"></div>
+      <div class="who"><span class="status" id="apiStatus"><i></i>System Ready</span><span class="avatar" id="avatar"></span></div>
+    </header>
+    <main id="view" class="view"></main>
+  </div>
+</div>
+<div id="modalRoot"></div><div id="toasts"></div>
+<script src="js/script.js"></script>
+</body>
+</html>
